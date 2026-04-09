@@ -1,0 +1,185 @@
+# =========================
+# ROS2 / Colcon build files
+# =========================
+build/
+install/
+log/
+
+# Colcon defaults
+.colcon/
+.colcon_install_layout
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.envrc/
+
+# =========================
+# C / C++
+# =========================
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# VS Code / IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ROS bag files (optional)
+# =========================
+*.db3
+*.bag
+
+# =========================
+# Temporary / backup files
+# =========================
+*~
+*.bak
+*.tmp
+
+# =========================
+# Gazebo / simulation cache
+# =========================
+*.world.sdf
+*.cache
+
+# =========================
+# Python packaging (if used)
+# =========================
+dist/
+build/
+*.egg-info/
+# =========================
+# ROS2 / Colcon build files
+# =========================
+build/
+install/
+log/
+
+.colcon/
+.colcon_install_layout
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env/
+.envrc/
+
+# =========================
+# C / C++
+# =========================
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# ROS bag files
+# =========================
+*.db3
+*.bag
+
+# =========================
+# Temporary files
+# =========================
+*~
+*.bak
+*.tmp
+
+# =========================
+# SECURITY: Keys & Secrets 🔐
+# =========================
+
+# SSH Keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Certificates
+*.crt
+*.cer
+
+# Env / secrets
+.env
+.env.*
+secrets.*
+config/secrets.yaml
+
+# API keys / tokens (common patterns)
+*.token
+*.secret
+
+# =========================
+# Optional (maps/datasets)
+# =========================
+*.pgm
+*.yaml
+datasets/
